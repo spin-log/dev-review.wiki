@@ -72,9 +72,9 @@ While I try to avoid dogmatism, I made a concerted disavowal of Google [circa 20
 
 Dropping the Chrome browser feels like just another step along this path.
 
-### dev: dev-log, dev-propose, dev-review
+### `dev` ⠶ {`log`, `pro`, `rev`}
 
-#### dev-log (`spin`⠶`log`⠶`dev`)
+#### dev-log (`spin`⠶`log`⠶`dev`⠶`log`)
 
 - TODO
 
