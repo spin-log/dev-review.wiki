@@ -1,3 +1,9 @@
+TODO:
+- finish sections off marked TODO
+  - explain why it's important to structure dev-propose by date rather than just having a wiki of all ideas
+  - explain how dev-log arose from physical log book, and what the plan is for that log book now
+    - consider moving this sort of documentation to project documentation rather than [just] this month's review
+
 ## New browser, new me
 
 After a long time trying to work within and according to the Google way of life, I've given up. This change precipitated a virtuous cycle of reordering the way I use my computer. What follows is an account of the changes, not as advice so much as to document this process to myself, as part of my own growth as a developer, and to highlight specific aspects which I began paying attention to within January 2018.
