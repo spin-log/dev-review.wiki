@@ -74,7 +74,7 @@ Dropping the Chrome browser feels like just another step along this path.
 
 ### `dev` ⠶ {`log`, `pro`, `rev`}
 
-#### dev-log (`spin`⠶`log`⠶`dev`⠶`log`)
+#### dev-log (`spin`⠶`log`⠶`dev`)
 
 - TODO
 
