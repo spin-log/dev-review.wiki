@@ -9,6 +9,11 @@ TODO:
 - note that though there's time involved on admin, there's also time regained from being able to address your own memory of what you were reading with specificity, as well as that due to the gain of focus when getting rid of open tabs
   - note that there is potential to take this too far, i.e. to incentivise opening "too many" tabs since they're now easily stowable
   - as a corollary, note that it's harmful to not revisit, and state a clear plan for how next month I will prioritise doing so [OPEN QUESTION]
+- on this note, look at the downsides of the behaviours adopted this month
+  - not to be negative, but to treat this like a self-performance review
+  - e.g. do all these logs allow oneself to avoid work
+    - perhaps possible, but only insofar as prior habits might, and it's not been the case this month - keeping a diary blocking out time [even though not always successful in noting all time usage] helps
+      - note that I tried apps (including the A.I. one, which I just saw again today on ProductHunt) and realised the key is actually to not be using a mobile to be doing the logging at all, since it's a low information bandwidth channel [cf. a computer keyboard, full size screen, etc.]
 - make a site for this to live in! antichronological, obviously
 
 ## New browser, new me
