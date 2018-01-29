@@ -15,6 +15,8 @@ TODO:
     - perhaps possible, but only insofar as prior habits might, and it's not been the case this month - keeping a diary blocking out time [even though not always successful in noting all time usage] helps
       - note that I tried apps (including the A.I. one, which I just saw again today on ProductHunt) and realised the key is actually to not be using a mobile to be doing the logging at all, since it's a low information bandwidth channel [cf. a computer keyboard, full size screen, etc.]
 - try and find some logic behind `qu`/`spin` namings (sure it's not totally arbitrary, just forgotten the reasoning)
+- don't call it a day after writing some prose, get some data
+  - make a section analysing which sites appeared in logs, what their content was, etc.
 - make a site for this to live in! antichronological, obviously
 
 ## New browser, new me
