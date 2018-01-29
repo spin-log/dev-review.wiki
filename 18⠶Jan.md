@@ -132,6 +132,10 @@ A pretty great month in terms of my organisation and general sense of growth tra
 
 # II ⠶ log analysis
 
+## `epi-log`
+
+- I've found myself saying "step change is possible" a lot
+
 # III ⠶ resolve
 
 - new objective function is to maximise time spent in flow state (flow is a good theme to concentrate on in `epi-log`)
