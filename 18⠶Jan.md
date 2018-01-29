@@ -74,15 +74,15 @@ Dropping the Chrome browser feels like just another step along this path.
 
 ### dev: dev-log, dev-propose, dev-review
 
-### dev-log (`spin`⠶`log`⠶`dev`)
+#### dev-log (`spin`⠶`log`⠶`dev`)
 
 - TODO
 
-### dev-propose (`spin`⠶`log`⠶`dev`⠶`pro`)
+#### dev-propose (`spin`⠶`log`⠶`dev`⠶`pro`)
 
 - TODO
 
-### dev-review (`spin`⠶`log`⠶`dev`⠶`rev`)
+#### dev-review (`spin`⠶`log`⠶`dev`⠶`rev`)
 
 I consider making logs in this way as probably inspired by the ideas of the 'quantified self' movement, and while I'd like to get to a point where automation/alerts systems could interface with them, they're pretty revolutionary on their own, i.e. as 'just physical aids', or 'just lists on a website', 'just wikis', etc. Obviously, adding a programmatic element to the process would just mean it takes less of my day to do admin work on, and that's certainly something to work towards. However, the main goal is to improve my way of thinking and processing - 'meta-heuristics' or what have you.
 
