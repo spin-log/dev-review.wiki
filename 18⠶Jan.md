@@ -17,7 +17,10 @@ TODO:
 - try and find some logic behind `qu`/`spin` namings (sure it's not totally arbitrary, just forgotten the reasoning)
 - don't call it a day after writing some prose, get some data
   - make a section analysing which sites appeared in logs, what their content was, etc.
+- actually, perhaps split the review process into 3: diarised, log analysis, and resolve
 - make a site for this to live in! antichronological, obviously
+
+# diarise
 
 ## New browser, new me
 
@@ -126,3 +129,11 @@ More than anything though, my concentration is at 100% when I put them on. I'm u
 A pretty great month in terms of my organisation and general sense of growth trajectory overall, it really does feel like I'm compounding virtuous cycles one after another. I haven't written about studies and programming in this review, but the logistic side of things was the most pertinent development. Next month I'm hoping to really power forward with this new infrastructure, get some sites up (I've started with `noto`⠶`fr`), and so much more.
 
 🙂 
+
+# log analysis
+
+# resolve
+
+- new objective function is to maximise time spent in flow state (flow is a good theme to concentrate on in `epi-log`
+- working through as much maths as possible
+- prepare LG submission
