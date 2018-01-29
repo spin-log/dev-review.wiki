@@ -142,6 +142,7 @@ A pretty great month in terms of my organisation and general sense of growth tra
 - revive naïve oculus and AUTOMATE !
 - organise `poll` regulatory reports and read, also finish 4IR book
 - first draft of DDS (see `foci`)
+- first draft of [queck feeds](https://github.com/spin-log/dev-propose/wiki/queck-feeds) (for alerts on DDS)
 - prepare LG submission
 - work in EC2/PaperSpace/Colab
 - GUI dev (I've done it in Java so Python won't actually be so hard)
