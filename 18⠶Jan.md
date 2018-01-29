@@ -20,7 +20,7 @@ TODO:
 - actually, perhaps split the review process into 3: diarised, log analysis, and resolve
 - make a site for this to live in! antichronological, obviously
 
-# diarise
+# I ⠶ diarise
 
 ## New browser, new me
 
@@ -130,9 +130,9 @@ A pretty great month in terms of my organisation and general sense of growth tra
 
 🙂 
 
-# log analysis
+# II ⠶ log analysis
 
-# resolve
+# III ⠶ resolve
 
 - new objective function is to maximise time spent in flow state (flow is a good theme to concentrate on in `epi-log`
 - working through as much maths as possible
