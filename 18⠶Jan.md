@@ -6,6 +6,9 @@ TODO:
 - forgot to mention `web-log`, `lus-log` etc.! go through all logs to ensure all have been covered
 - note where you expect more logs to come
   - upload all of January's `epi-log` notes! then mention them [with a link] here
+- note that though there's time involved on admin, there's also time regained from being able to address your own memory of what you were reading with specificity, as well as that due to the gain of focus when getting rid of open tabs
+  - note that there is potential to take this too far, i.e. to incentivise opening "too many" tabs since they're now easily stowable
+  - as a corollary, note that it's harmful to not revisit, and state a clear plan for how next month I will prioritise doing so [OPEN QUESTION]
 - make a site for this to live in! antichronological, obviously
 
 ## New browser, new me
