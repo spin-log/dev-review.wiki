@@ -5,6 +5,7 @@ TODO:
     - consider moving this sort of documentation to project documentation rather than [just] this month's review
 - forgot to mention `web-log`, `lus-log` etc.! go through all logs to ensure all have been covered
 - note where you expect more logs to come
+- make a site for this to live in! antichronological, obviously
 
 ## New browser, new me
 
