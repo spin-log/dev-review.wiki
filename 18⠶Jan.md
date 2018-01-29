@@ -78,7 +78,7 @@ Dropping the Chrome browser feels like just another step along this path.
 
 - TODO
 
-### dev-propose (`spin`⠶`log`⠶`dev-pro`)
+### dev-propose (`spin`⠶`log`⠶`dev`⠶`pro`)
 
 - TODO
 
