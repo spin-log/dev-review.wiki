@@ -1,8 +1,10 @@
 TODO:
 - finish sections off marked TODO
-  - explain why it's important to structure dev-propose by date rather than just having a wiki of all ideas
+  - explain why it's important to structure `dev-propose` by date rather than just having a wiki of all ideas
   - explain how dev-log arose from physical log book, and what the plan is for that log book now
     - consider moving this sort of documentation to project documentation rather than [just] this month's review
+- forgot to mention `web-log`, `lus-log` etc.! go through all logs to ensure all have been covered
+- note where you expect more logs to come
 
 ## New browser, new me
 
