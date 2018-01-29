@@ -134,7 +134,7 @@ A pretty great month in terms of my organisation and general sense of growth tra
 
 # III ⠶ resolve
 
-- new objective function is to maximise time spent in flow state (flow is a good theme to concentrate on in `epi-log`
+- new objective function is to maximise time spent in flow state (flow is a good theme to concentrate on in `epi-log`)
 - second new objective function is to maximise revisitation of what wasn't read last month
   - perhaps also do something with this: what can you do to narrate this process of visitation (obviously not seeking the very misguided attempts to 'blog everything')
 - working through as much maths as possible
