@@ -96,10 +96,12 @@ I've had bluetooth headphones for years now, but after breaking a few consecutiv
 
 ...now that I have headphones again, I went running for the first time in a while, which as everyone knows is good for thinking.
 
+More than anything though, my concentration is at 100% when I put them on. I'm unsure if it's the simple blocking off of ambient noise or some psychological effect I'll only figure out over time, but the effect has been strong, unexpected, and lasting. As soon as I clocked it had happened I put two and two together and made a 300+ hour techno playlist (which both sounds better in these headphones and is a total productivity cliché).
+
 ---
 
 ## ƒin
 
-A pretty great month in terms of my organisation overall, it really does feel like I'm compounding virtuous cycles one after another. I haven't written about studies and programming in this review, but the logistic side of things was the most pertinent development. Next month I'm hoping to really power forward with this new infrastructure, get some sites up (I've started with `noto`⠶`fr`), and so much more.
+A pretty great month in terms of my organisation and general sense of growth trajectory overall, it really does feel like I'm compounding virtuous cycles one after another. I haven't written about studies and programming in this review, but the logistic side of things was the most pertinent development. Next month I'm hoping to really power forward with this new infrastructure, get some sites up (I've started with `noto`⠶`fr`), and so much more.
 
 🙂 
