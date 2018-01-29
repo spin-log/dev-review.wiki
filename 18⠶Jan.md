@@ -136,4 +136,7 @@ A pretty great month in terms of my organisation and general sense of growth tra
 
 - new objective function is to maximise time spent in flow state (flow is a good theme to concentrate on in `epi-log`
 - working through as much maths as possible
+- first draft of DDS (see `foci`)
 - prepare LG submission
+- work in EC2/PaperSpace/Colab
+- GUI dev (I've done it in Java so Python won't actually be so hard)
