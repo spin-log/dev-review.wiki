@@ -5,6 +5,7 @@ TODO:
     - consider moving this sort of documentation to project documentation rather than [just] this month's review
 - forgot to mention `web-log`, `lus-log` etc.! go through all logs to ensure all have been covered
 - note where you expect more logs to come
+  - upload all of January's `epi-log` notes! then mention them [with a link] here
 - make a site for this to live in! antichronological, obviously
 
 ## New browser, new me
@@ -59,7 +60,7 @@ In the general projects I use as a sort of memory palace (some parts of which ha
 
 `log` is a subproject of _spin.systems_ with a couple of meanings, though here the focus is simply that it is 'responsible for' all logs under `spin` [and queck, with which `spin` 'interacts with']. [See [dev-propose](https://github.com/spin-log/dev-propose/wiki/develop-spin%E2%A0%B6fan) for details of other aspects of `log`]
 
-The main log (which I've been using longest) is a physical notepad of 'epigrammatic discourse' (for want of a better phrase). When a unique thought or novel way of thinking hits me, I write it down (the title usually serving as a sort of 'epigram'), then develop this thought out a bit longer (but for no longer than is concise where I can help it) giving a very satisfying form of extended writing, and overall increasing my confidence to draw out, express, and build upon the unique thoughts I have (and conversely, to deprioritise received ideas).
+The log I've been using longest (since mid-/late-2017, itself an evolution of a prior notebook I had which became very disorganised but nevertheless a very fertile host of ideas) is a physical notepad of 'epigrammatic discourse' (for want of a better phrase). When a unique thought or novel way of thinking hits me, I write it down (the title usually serving as a sort of 'epigram'), then develop this thought out a bit longer (but for no longer than is concise where I can help it) giving a very satisfying form of extended writing, and overall increasing my confidence to draw out, express, and build upon the unique thoughts I have (and conversely, to deprioritise received/petty/jejune ideas).
 
 ### `qu`⠶`reed`⠶`log`
 
