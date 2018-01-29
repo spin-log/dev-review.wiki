@@ -100,6 +100,6 @@ I've had bluetooth headphones for years now, but after breaking a few consecutiv
 
 ## ƒin
 
-A pretty great month in terms of my organisation overall, it really does feel like I'm stacking virtuous cycles on top of one another. I haven't written about studies and programming in this review, but the logistic side of things was the most pertinent development. Next month I'm hoping to really power forward with this new infrastructure, get some sites up (I've started with `noto`⠶`fr`), and so much more.
+A pretty great month in terms of my organisation overall, it really does feel like I'm compounding virtuous cycles one after another. I haven't written about studies and programming in this review, but the logistic side of things was the most pertinent development. Next month I'm hoping to really power forward with this new infrastructure, get some sites up (I've started with `noto`⠶`fr`), and so much more.
 
 🙂 
