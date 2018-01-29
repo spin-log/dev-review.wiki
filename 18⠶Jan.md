@@ -135,7 +135,12 @@ A pretty great month in terms of my organisation and general sense of growth tra
 # III ⠶ resolve
 
 - new objective function is to maximise time spent in flow state (flow is a good theme to concentrate on in `epi-log`
+- second new objective function is to maximise revisitation of what wasn't read last month
+  - perhaps also do something with this: what can you do to narrate this process of visitation (obviously not seeking the very misguided attempts to 'blog everything')
 - working through as much maths as possible
+- work through more data science tutorials
+- revive naïve oculus and AUTOMATE !
+- organise `poll` regulatory reports and read, also finish 4IR book
 - first draft of DDS (see `foci`)
 - prepare LG submission
 - work in EC2/PaperSpace/Colab
