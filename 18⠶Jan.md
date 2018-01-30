@@ -133,6 +133,12 @@ A pretty great month in terms of my organisation and general sense of growth tra
 
 # II ⠶ log analysis
 
+## `reed` ⠶ `log`
+
+Going through `reed`⠶`web` (a collection of web links), I realised there should be a few more categories added, and subsequently split the list into `src` (source code I wanted to read), `doc` (documentation I was in the process of reading or marked to read), `pol` (geopolitically related links, under the purview of the `poll` project but not warranting a full entry in `poll`⠶[`pen`](https://github.com/qu-poll/pen/wiki/)), `edu` (educational material, from full courses to guides/walkthroughs/tutorials on specific tasks/aspects of ML research/practice)
+
+- TODO: finish section
+
 ## `epi-log`
 
 - I've found myself saying "step change is possible" a lot
