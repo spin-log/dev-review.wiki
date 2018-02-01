@@ -1,1 +1,1 @@
-- `spin` ⠶ `log` ⠶ [`dev`](https://github.com/spin-log/dev/wiki/) ⠶ {[`pro`](https://github.com/spin-log/dev-propose/wiki/) , [`rev`](https://github.com/spin-log/dev-review/wiki/)}
+- `spin` ⠶ `log` ⠶ [`dev`](https://github.com/spin-log/dev/wiki/) ⠶ {[`pro`](https://github.com/spin-log/dev-propose/wiki/) , [__`rev`__](https://github.com/spin-log/dev-review/wiki/)}
