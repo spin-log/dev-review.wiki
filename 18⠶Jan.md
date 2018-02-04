@@ -19,6 +19,7 @@ TODO:
 - don't call it a day after writing some prose, get some data
   - make a section analysing which sites appeared in logs, what their content was, etc.
 - actually, perhaps split the review process into 3: diarised, log analysis, and resolve
+- [this](https://www.epicpeople.org/theory-in-design-research/) is very good on personal workflows
 - make a site for this to live in! antichronological, obviously
 
 # I ⠶ diarise
