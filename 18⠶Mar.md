@@ -2,7 +2,7 @@
 
 ## Recap
 
-- At the end of January (see: [18⠶Jan][jan18_rev], I wrote about the various new behavioural traits I'd developed around logging (etc.)
+- At the end of January (see: [18⠶Jan][jan18_rev]), I wrote about the various new behavioural traits I'd developed around logging (etc.)
 - I let some logs slide this month (most notably `epi-log`) and have recently found that I can send tabs from my mobile to my laptop [using Chrome `Remote devices`][remote_devices_chrome]
   - This offers the possibility of just offloading tabs each day, rather than manually adding and curating (the curation could be done automatically, with a confirmation step perhaps?)
 
